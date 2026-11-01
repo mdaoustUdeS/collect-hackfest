@@ -388,7 +388,7 @@
 
       <!-- Mobile-only footer: CTAs and language switcher moved from header-right -->
       <div class="mobile-nav-cta">
-        <a href="https://www.eventbrite.com/e/hackfest-2026-level-up-edition-registration-1816217959809?aff=oddtdtcreator" class="btn btn-primary">S'inscrire</a>
+        <a href="https://www.eventbrite.ca/e/hackfest-2027-19x19-edition-registration-2004172443730?aff=oddtdtcreator" class="btn btn-primary">S'inscrire</a>
         <a href="https://sponsorship.hackfest.ca" class="btn btn-sponsor">Commanditer l'événement</a>
         <a href="https://hackfest.ca/en/ctfs/" class="mobile-nav-lang">
           <svg class="globe-icon" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2">
@@ -400,7 +400,7 @@
     </nav>
     <div class="header-right">
       <a href="https://hackfest.ca/en/ctfs/" class="lang-switch"><svg class="globe-icon" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg> EN</a>
-      <a href="https://www.eventbrite.com/e/hackfest-2026-level-up-edition-registration-1816217959809?aff=oddtdtcreator" class="btn btn-primary btn-sm">S'inscrire</a>
+      <a href="https://www.eventbrite.ca/e/hackfest-2027-19x19-edition-registration-2004172443730?aff=oddtdtcreator" class="btn btn-primary btn-sm">S'inscrire</a>
       <a href="https://sponsorship.hackfest.ca" class="btn btn-sponsor btn-sm">Commanditer l'événement</a>
       <button class="hamburger" id="hamburger" aria-label="Menu">
         <span></span><span></span><span></span>
@@ -419,7 +419,7 @@
         
         <div class="cta-buttons">
           
-          <a href="https://www.eventbrite.com/e/hackfest-2026-level-up-edition-registration-1816217959809?aff=oddtdtcreator" class="btn btn-primary btn-lg">S'inscrire</a>
+          <a href="https://www.eventbrite.ca/e/hackfest-2027-19x19-edition-registration-2004172443730?aff=oddtdtcreator" class="btn btn-primary btn-lg">S'inscrire</a>
           
           <a href="https://sponsorship.hackfest.ca" class="btn btn-sponsor btn-lg">Commanditer l'événement</a>
         </div>
@@ -471,7 +471,7 @@
             <p class="ctf-card-access">Billet Hackfest + CTF requis</p>
 
             
-            <a href="https://www.eventbrite.com/e/hackfest-2026-level-up-edition-registration-1816217959809?aff=oddtdtcreator" class="ctf-card-register" target="_blank" rel="noopener">
+            <a href="https://www.eventbrite.ca/e/hackfest-2027-19x19-edition-registration-2004172443730?aff=oddtdtcreator" class="ctf-card-register" target="_blank" rel="noopener">
               Le HFCTF demande le billet Hackfest + CTF : cliquez ici pour vous inscrire.
             </a>
             
@@ -484,7 +484,7 @@
               <a href="https://hackfest.ca/ctfs/hfctf/" class="ctf-btn ctf-btn--outline">En savoir plus</a>
               
               
-              <a href="https://www.eventbrite.com/e/hackfest-2026-level-up-edition-registration-1816217959809?aff=oddtdtcreator" class="ctf-btn ctf-btn--register" target="_blank" rel="noopener">S&#39;inscrire</a>
+              <a href="https://www.eventbrite.ca/e/hackfest-2027-19x19-edition-registration-2004172443730?aff=oddtdtcreator" class="ctf-btn ctf-btn--register" target="_blank" rel="noopener">S&#39;inscrire</a>
               
             </div>
           </div>
@@ -591,7 +591,7 @@
             <p class="ctf-card-access">Billet du Hackfest requis</p>
 
             
-            <a href="https://www.eventbrite.com/e/hackfest-2026-level-up-edition-registration-1816217959809?aff=oddtdtcreator" class="ctf-card-register" target="_blank" rel="noopener">
+            <a href="https://www.eventbrite.ca/e/hackfest-2027-19x19-edition-registration-2004172443730?aff=oddtdtcreator" class="ctf-card-register" target="_blank" rel="noopener">
               Un billet du Hackfest est requis pour participer : procurez-vous le vôtre dès maintenant, cliquez ici.
             </a>
             
@@ -606,7 +606,7 @@
               <a href="https://hackfest.ca/ctfs/stealthcup/" class="ctf-btn ctf-btn--outline">En savoir plus</a>
               
               
-              <a href="https://www.eventbrite.com/e/hackfest-2026-level-up-edition-registration-1816217959809?aff=oddtdtcreator" class="ctf-btn ctf-btn--register" target="_blank" rel="noopener">S&#39;inscrire au Hackfest</a>
+              <a href="https://www.eventbrite.ca/e/hackfest-2027-19x19-edition-registration-2004172443730?aff=oddtdtcreator" class="ctf-btn ctf-btn--register" target="_blank" rel="noopener">S&#39;inscrire au Hackfest</a>
               
             </div>
           </div>
@@ -622,7 +622,7 @@
           
           <div class="ctf-card-media">
             
-            <a href="https://www.eventbrite.com/e/hackfest-2026-level-up-edition-registration-1816217959809?aff=oddtdtcreator" class="ctf-card-media-link" tabindex="-1" aria-hidden="true" target="_blank" rel="noopener">
+            <a href="https://www.eventbrite.ca/e/hackfest-2027-19x19-edition-registration-2004172443730?aff=oddtdtcreator" class="ctf-card-media-link" tabindex="-1" aria-hidden="true" target="_blank" rel="noopener">
               <img src="https://hackfest.ca/assets/images/ctfs/escape2.webp" alt="Escape Room" loading="lazy">
             </a>
             
@@ -652,7 +652,7 @@
             <p class="ctf-card-access">Billet Hackfest + CTF requis</p>
 
             
-            <a href="https://www.eventbrite.com/e/hackfest-2026-level-up-edition-registration-1816217959809?aff=oddtdtcreator" class="ctf-card-register" target="_blank" rel="noopener">
+            <a href="https://www.eventbrite.ca/e/hackfest-2027-19x19-edition-registration-2004172443730?aff=oddtdtcreator" class="ctf-card-register" target="_blank" rel="noopener">
               Accessible avec le billet Hackfest + CTF : cliquez ici pour vous inscrire.
             </a>
             
@@ -663,7 +663,7 @@
             <div class="ctf-card-actions">
               
               
-              <a href="https://www.eventbrite.com/e/hackfest-2026-level-up-edition-registration-1816217959809?aff=oddtdtcreator" class="ctf-btn ctf-btn--register" target="_blank" rel="noopener">S&#39;inscrire</a>
+              <a href="https://www.eventbrite.ca/e/hackfest-2027-19x19-edition-registration-2004172443730?aff=oddtdtcreator" class="ctf-btn ctf-btn--register" target="_blank" rel="noopener">S&#39;inscrire</a>
               
             </div>
           </div>
@@ -709,7 +709,7 @@
             <p class="ctf-card-access">Inclus avec le billet du Hackfest</p>
 
             
-            <a href="https://www.eventbrite.com/e/hackfest-2026-level-up-edition-registration-1816217959809?aff=oddtdtcreator" class="ctf-card-register" target="_blank" rel="noopener">
+            <a href="https://www.eventbrite.ca/e/hackfest-2027-19x19-edition-registration-2004172443730?aff=oddtdtcreator" class="ctf-card-register" target="_blank" rel="noopener">
               Aucune inscription séparée : votre billet du Hackfest suffit.
             </a>
             
@@ -722,7 +722,7 @@
               <a href="https://hackfest.ca/ctfs/beginner/" class="ctf-btn ctf-btn--outline">En savoir plus</a>
               
               
-              <a href="https://www.eventbrite.com/e/hackfest-2026-level-up-edition-registration-1816217959809?aff=oddtdtcreator" class="ctf-btn ctf-btn--register" target="_blank" rel="noopener">Obtenir un billet</a>
+              <a href="https://www.eventbrite.ca/e/hackfest-2027-19x19-edition-registration-2004172443730?aff=oddtdtcreator" class="ctf-btn ctf-btn--register" target="_blank" rel="noopener">Obtenir un billet</a>
               
             </div>
           </div>
@@ -768,7 +768,7 @@
             <p class="ctf-card-access">Inclus avec le billet du Hackfest</p>
 
             
-            <a href="https://www.eventbrite.com/e/hackfest-2026-level-up-edition-registration-1816217959809?aff=oddtdtcreator" class="ctf-card-register" target="_blank" rel="noopener">
+            <a href="https://www.eventbrite.ca/e/hackfest-2027-19x19-edition-registration-2004172443730?aff=oddtdtcreator" class="ctf-card-register" target="_blank" rel="noopener">
               Aucune inscription séparée : votre billet du Hackfest suffit.
             </a>
             
@@ -781,7 +781,7 @@
               <a href="https://hackfest.ca/ctfs/lockpicking/" class="ctf-btn ctf-btn--outline">Règlements et horaire</a>
               
               
-              <a href="https://www.eventbrite.com/e/hackfest-2026-level-up-edition-registration-1816217959809?aff=oddtdtcreator" class="ctf-btn ctf-btn--register" target="_blank" rel="noopener">Obtenir un billet</a>
+              <a href="https://www.eventbrite.ca/e/hackfest-2027-19x19-edition-registration-2004172443730?aff=oddtdtcreator" class="ctf-btn ctf-btn--register" target="_blank" rel="noopener">Obtenir un billet</a>
               
             </div>
           </div>
@@ -852,7 +852,7 @@
           
           <div class="ctf-card-media">
             
-            <a href="https://www.eventbrite.com/e/hackfest-2026-level-up-edition-registration-1816217959809?aff=oddtdtcreator" class="ctf-card-media-link" tabindex="-1" aria-hidden="true" target="_blank" rel="noopener">
+            <a href="https://www.eventbrite.ca/e/hackfest-2027-19x19-edition-registration-2004172443730?aff=oddtdtcreator" class="ctf-card-media-link" tabindex="-1" aria-hidden="true" target="_blank" rel="noopener">
               <img src="https://hackfest.ca/assets/images/ctfs/brainfuck.webp" alt="BrainFuck" loading="lazy">
             </a>
             
@@ -882,7 +882,7 @@
             <p class="ctf-card-access">Inclus avec le billet du Hackfest</p>
 
             
-            <a href="https://www.eventbrite.com/e/hackfest-2026-level-up-edition-registration-1816217959809?aff=oddtdtcreator" class="ctf-card-register" target="_blank" rel="noopener">
+            <a href="https://www.eventbrite.ca/e/hackfest-2027-19x19-edition-registration-2004172443730?aff=oddtdtcreator" class="ctf-card-register" target="_blank" rel="noopener">
               Aucune inscription séparée : votre billet du Hackfest suffit.
             </a>
             
@@ -893,7 +893,7 @@
             <div class="ctf-card-actions">
               
               
-              <a href="https://www.eventbrite.com/e/hackfest-2026-level-up-edition-registration-1816217959809?aff=oddtdtcreator" class="ctf-btn ctf-btn--register" target="_blank" rel="noopener">Obtenir un billet</a>
+              <a href="https://www.eventbrite.ca/e/hackfest-2027-19x19-edition-registration-2004172443730?aff=oddtdtcreator" class="ctf-btn ctf-btn--register" target="_blank" rel="noopener">Obtenir un billet</a>
               
             </div>
           </div>

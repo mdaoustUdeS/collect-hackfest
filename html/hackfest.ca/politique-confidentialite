@@ -378,7 +378,7 @@
 
       <!-- Mobile-only footer: CTAs and language switcher moved from header-right -->
       <div class="mobile-nav-cta">
-        <a href="https://www.eventbrite.com/e/hackfest-2026-level-up-edition-registration-1816217959809?aff=oddtdtcreator" class="btn btn-primary">S'inscrire</a>
+        <a href="https://www.eventbrite.ca/e/hackfest-2027-19x19-edition-registration-2004172443730?aff=oddtdtcreator" class="btn btn-primary">S'inscrire</a>
         <a href="https://sponsorship.hackfest.ca" class="btn btn-sponsor">Commanditer l'événement</a>
         <a href="https://hackfest.ca/en/privacy-policy/" class="mobile-nav-lang">
           <svg class="globe-icon" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2">
@@ -390,7 +390,7 @@
     </nav>
     <div class="header-right">
       <a href="https://hackfest.ca/en/privacy-policy/" class="lang-switch"><svg class="globe-icon" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg> EN</a>
-      <a href="https://www.eventbrite.com/e/hackfest-2026-level-up-edition-registration-1816217959809?aff=oddtdtcreator" class="btn btn-primary btn-sm">S'inscrire</a>
+      <a href="https://www.eventbrite.ca/e/hackfest-2027-19x19-edition-registration-2004172443730?aff=oddtdtcreator" class="btn btn-primary btn-sm">S'inscrire</a>
       <a href="https://sponsorship.hackfest.ca" class="btn btn-sponsor btn-sm">Commanditer l'événement</a>
       <button class="hamburger" id="hamburger" aria-label="Menu">
         <span></span><span></span><span></span>
