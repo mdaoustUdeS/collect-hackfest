@@ -28,7 +28,7 @@
 
 
 <!-- Primary meta -->
-<title>Horaire — Hackfest 2026</title>
+<title>Horaire — Hackfest 2027 - 19x19 Go Edition</title>
 <meta name="description" content="Horaire du Hackfest 2026 et de POLAR : 29, 30 et 31 octobre à Québec. Conférences, ateliers, villages, CTF, spectacles et activités de soirée.">
 
 
@@ -36,21 +36,21 @@
 
 <!-- Open Graph -->
 <meta property="og:type"        content="website">
-<meta property="og:site_name"   content="Hackfest 2026">
-<meta property="og:title"       content="Horaire — Hackfest 2026">
+<meta property="og:site_name"   content="Hackfest 2027 - 19x19 Go Edition">
+<meta property="og:title"       content="Horaire — Hackfest 2027 - 19x19 Go Edition">
 <meta property="og:description" content="Horaire du Hackfest 2026 et de POLAR : 29, 30 et 31 octobre à Québec. Conférences, ateliers, villages, CTF, spectacles et activités de soirée.">
 <meta property="og:url"         content="https://hackfest.ca/horaire/">
 <meta property="og:image"       content="https://hackfest.ca/assets/images/og/horaire.jpg">
 <meta property="og:image:width"  content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt"   content="Hackfest 2026">
+<meta property="og:image:alt"   content="Hackfest 2027 - 19x19 Go Edition">
 <meta property="og:locale"      content="fr_CA">
 <meta property="og:updated_time" content="2026-10-22T00:00:00+00:00">
 
 <!-- Twitter Card -->
 <meta name="twitter:card"        content="summary_large_image">
 <meta name="twitter:site"        content="@hackfest_ca">
-<meta name="twitter:title"       content="Horaire — Hackfest 2026">
+<meta name="twitter:title"       content="Horaire — Hackfest 2027 - 19x19 Go Edition">
 <meta name="twitter:description" content="Horaire du Hackfest 2026 et de POLAR : 29, 30 et 31 octobre à Québec. Conférences, ateliers, villages, CTF, spectacles et activités de soirée.">
 <meta name="twitter:image"       content="https://hackfest.ca/assets/images/og/horaire.jpg">
 
@@ -76,90 +76,28 @@
 {
   "@context": "https://schema.org",
   "@type": "ConferenceEvent",
-  "@id": "https://hackfest.ca/#event-2026",
-  "name": "Hackfest 2026",
-  "description": "18e édition du Hackfest, conférence annuelle de cybersécurité et de hacking à Québec : conférences, formations, CTF, villages et POLAR. Événement bilingue, en français et en anglais.",
+  "@id": "https://hackfest.ca/#event-2027",
+  "name": "Hackfest 2027",
+  "description": "19e édition du Hackfest, conférence annuelle de cybersécurité et de hacking à Québec : conférences, formations, CTF, villages et POLAR. Événement bilingue, en français et en anglais.",
   "inLanguage": ["fr-CA", "en-CA"],
   "url": "https://hackfest.ca/",
   "image": ["https://hackfest.ca/assets/images/og/default.jpg"],
-  "startDate": "2026-10-29",
-  "endDate": "2026-10-31",
+  "startDate": "2027-10-21",
+  "endDate": "2027-10-23",
   "eventStatus": "https://schema.org/EventScheduled",
   "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
   "location": {
     "@type": "Place",
-    "name": "Centre des congrès de Québec",
+    "name": "Québec, QC",
     "address": {
       "@type": "PostalAddress",
-      "streetAddress": "1000 Boulevard René-Lévesque Est",
       "addressLocality": "Québec",
       "addressRegion": "QC",
-      "postalCode": "G1R 5T8",
+      
       "addressCountry": "CA"
     }
   },
-  "offers": [
-    {
-      "@type": "Offer",
-      "name": "Hackfest",
-      "url": "https://www.eventbrite.ca/e/hackfest-2026-level-up-edition-tickets-1816217959809",
-      "price": 150,
-      "priceCurrency": "CAD",
-      "priceSpecification": {
-        "@type": "PriceSpecification",
-        "price": 150,
-        "priceCurrency": "CAD",
-        "valueAddedTaxIncluded": false
-      },
-      "availability": "https://schema.org/InStock"
-    }
-,
-    {
-      "@type": "Offer",
-      "name": "CTF",
-      "url": "https://www.eventbrite.ca/e/hackfest-2026-level-up-edition-tickets-1816217959809",
-      "price": 15,
-      "priceCurrency": "CAD",
-      "priceSpecification": {
-        "@type": "PriceSpecification",
-        "price": 15,
-        "priceCurrency": "CAD",
-        "valueAddedTaxIncluded": false
-      },
-      "availability": "https://schema.org/InStock"
-    }
-,
-    {
-      "@type": "Offer",
-      "name": "POLAR",
-      "url": "https://www.eventbrite.ca/e/hackfest-2026-level-up-edition-tickets-1816217959809",
-      "price": 330,
-      "priceCurrency": "CAD",
-      "priceSpecification": {
-        "@type": "PriceSpecification",
-        "price": 330,
-        "priceCurrency": "CAD",
-        "valueAddedTaxIncluded": false
-      },
-      "availability": "https://schema.org/InStock"
-    }
-,
-    {
-      "@type": "Offer",
-      "name": "Hackfest + POLAR",
-      "url": "https://www.eventbrite.ca/e/hackfest-2026-level-up-edition-tickets-1816217959809",
-      "price": 420,
-      "priceCurrency": "CAD",
-      "priceSpecification": {
-        "@type": "PriceSpecification",
-        "price": 420,
-        "priceCurrency": "CAD",
-        "valueAddedTaxIncluded": false
-      },
-      "availability": "https://schema.org/InStock"
-    }
-
-  ],
+  
   "organizer": {
     "@type": "Organization",
     "@id": "https://hackfest.ca/#organization",
@@ -232,13 +170,12 @@
   "subEvent": [
     {
       "@type": "ConferenceEvent",
-      "@id": "https://hackfest.ca/#polar-2026",
-      "name": "POLAR 2026",
+      "@id": "https://hackfest.ca/#polar-2027",
+      "name": "POLAR 2027",
       "description": "Polar 2026 - Le rendez-vous annuel des décideurs en sécurité",
       "url": "https://hackfest.ca/polar/",
       "image": ["https://hackfest.ca/assets/images/og/polar.jpg"],
-      "startDate": "2026-10-29T08:00:00-04:00",
-      "endDate": "2026-10-29T18:00:00-04:00",
+      "startDate": "2027-10-21",
       "eventStatus": "https://schema.org/EventScheduled",
       "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
       "location": {
@@ -253,33 +190,18 @@
           "addressCountry": "CA"
         }
       },
-      "offers": [{
-      "@type": "Offer",
-      "name": "POLAR",
-      "url": "https://www.eventbrite.ca/e/hackfest-2026-level-up-edition-tickets-1816217959809",
-      "price": 330,
-      "priceCurrency": "CAD",
-      "priceSpecification": {
-        "@type": "PriceSpecification",
-        "price": 330,
-        "priceCurrency": "CAD",
-        "valueAddedTaxIncluded": false
-      },
-      "availability": "https://schema.org/InStock"
-    }
-],
       "organizer": { "@type": "Organization", "@id": "https://hackfest.ca/#organization", "name": "Hackfest", "url": "https://hackfest.ca/" }
     }
 ,
     {
       "@type": "EducationEvent",
-      "@id": "https://hackfest.ca/#trainings-2026",
-      "name": "Formations Hackfest 2026",
+      "@id": "https://hackfest.ca/#trainings-2027",
+      "name": "Formations Hackfest 2027",
       "description": "7 formations en cybersécurité au Hackfest 2026, de débutant à avancé, avec des experts reconnus. Billet Hackfest inclus.",
       "url": "https://hackfest.ca/formations/",
       "image": ["https://hackfest.ca/assets/images/og/training.jpg"],
-      "startDate": "2026-10-26",
-      "endDate": "2026-10-29",
+      "startDate": "2027-10-18",
+      "endDate": "2027-10-21",
       "eventStatus": "https://schema.org/EventScheduled",
       "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
       "location": {
@@ -294,144 +216,6 @@
           "addressCountry": "CA"
         }
       },
-      "offers": [{
-      "@type": "Offer",
-      "name": "POLAR",
-      "url": "https://www.eventbrite.ca/e/hackfest-2026-level-up-edition-tickets-1816217959809",
-      "price": 330,
-      "priceCurrency": "CAD",
-      "priceSpecification": {
-        "@type": "PriceSpecification",
-        "price": 330,
-        "priceCurrency": "CAD",
-        "valueAddedTaxIncluded": false
-      },
-      "availability": "https://schema.org/InStock"
-    }
-],
-      "organizer": { "@type": "Organization", "@id": "https://hackfest.ca/#organization", "name": "Hackfest", "url": "https://hackfest.ca/" }
-    }
-,
-    {
-      "@type": "Event",
-      "@id": "https://hackfest.ca/#hfctf-2026",
-      "name": "CTF Hackfest 2026 (HFCTF)",
-      "description": "Le HFCTF 2026 : 24 heures de compétition, 60+ équipes de 6, des dizaines de défis en cybersécurité. Du 29 octobre 18h au 30 octobre 18h, sur place au Centre des congrès de Québec.",
-      "url": "https://hackfest.ca/ctfs/hfctf/",
-      "image": ["https://hackfest.ca/assets/images/og/ctf-hfctf.jpg"],
-      "startDate": "2026-10-29T18:00:00-04:00",
-      "endDate": "2026-10-30T18:00:00-04:00",
-      "eventStatus": "https://schema.org/EventScheduled",
-      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-      "location": {
-        "@type": "Place",
-        "name": "Centre des congrès de Québec",
-        "address": {
-          "@type": "PostalAddress",
-          "streetAddress": "1000 Boulevard René-Lévesque Est",
-          "addressLocality": "Québec",
-          "addressRegion": "QC",
-          "postalCode": "G1R 5T8",
-          "addressCountry": "CA"
-        }
-      },
-      "offers": [{
-      "@type": "Offer",
-      "name": "CTF",
-      "url": "https://www.eventbrite.ca/e/hackfest-2026-level-up-edition-tickets-1816217959809",
-      "price": 15,
-      "priceCurrency": "CAD",
-      "priceSpecification": {
-        "@type": "PriceSpecification",
-        "price": 15,
-        "priceCurrency": "CAD",
-        "valueAddedTaxIncluded": false
-      },
-      "availability": "https://schema.org/InStock"
-    }
-],
-      "organizer": { "@type": "Organization", "@id": "https://hackfest.ca/#organization", "name": "Hackfest", "url": "https://hackfest.ca/" }
-    }
-,
-    {
-      "@type": "Event",
-      "@id": "https://hackfest.ca/#stealthcup-2026",
-      "name": "StealthCup 2026",
-      "description": "StealthCup au Hackfest 2026 : des red teams attaquent un réseau IT/OT surveillé et sont notées sur leur discrétion. Samedi 31 octobre, 9h à 17h, Québec.",
-      "url": "https://hackfest.ca/ctfs/stealthcup/",
-      "image": ["https://hackfest.ca/assets/images/og/ctf-stealthcup.jpg"],
-      "startDate": "2026-10-31T09:00:00-04:00",
-      "endDate": "2026-10-31T17:00:00-04:00",
-      "eventStatus": "https://schema.org/EventScheduled",
-      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-      "location": {
-        "@type": "Place",
-        "name": "Centre des congrès de Québec",
-        "address": {
-          "@type": "PostalAddress",
-          "streetAddress": "1000 Boulevard René-Lévesque Est",
-          "addressLocality": "Québec",
-          "addressRegion": "QC",
-          "postalCode": "G1R 5T8",
-          "addressCountry": "CA"
-        }
-      },
-      "offers": [{
-      "@type": "Offer",
-      "name": "CTF",
-      "url": "https://www.eventbrite.ca/e/hackfest-2026-level-up-edition-tickets-1816217959809",
-      "price": 15,
-      "priceCurrency": "CAD",
-      "priceSpecification": {
-        "@type": "PriceSpecification",
-        "price": 15,
-        "priceCurrency": "CAD",
-        "valueAddedTaxIncluded": false
-      },
-      "availability": "https://schema.org/InStock"
-    }
-],
-      "organizer": { "@type": "Organization", "@id": "https://hackfest.ca/#organization", "name": "Hackfest", "url": "https://hackfest.ca/" }
-    }
-,
-    {
-      "@type": "SocialEvent",
-      "@id": "https://hackfest.ca/#afterdark-2026",
-      "name": "Afterdark 2026",
-      "description": "La soirée nocturne du Hackfest : poker, Ghost Talks et concours de social engineering 18+. 31 octobre 2026, 19h.",
-      "url": "https://hackfest.ca/after-dark/",
-      "image": ["https://hackfest.ca/assets/images/og/afterdark.jpg"],
-      "startDate": "2026-10-31T19:00:00-04:00",
-      "endDate": "2026-11-01T01:00:00-04:00",
-      "eventStatus": "https://schema.org/EventScheduled",
-      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-      "location": {
-        "@type": "Place",
-        "name": "Centre des congrès de Québec",
-        "address": {
-          "@type": "PostalAddress",
-          "streetAddress": "1000 Boulevard René-Lévesque Est",
-          "addressLocality": "Québec",
-          "addressRegion": "QC",
-          "postalCode": "G1R 5T8",
-          "addressCountry": "CA"
-        }
-      },
-      "offers": [{
-      "@type": "Offer",
-      "name": "CTF",
-      "url": "https://www.eventbrite.ca/e/hackfest-2026-level-up-edition-tickets-1816217959809",
-      "price": 15,
-      "priceCurrency": "CAD",
-      "priceSpecification": {
-        "@type": "PriceSpecification",
-        "price": 15,
-        "priceCurrency": "CAD",
-        "valueAddedTaxIncluded": false
-      },
-      "availability": "https://schema.org/InStock"
-    }
-],
       "organizer": { "@type": "Organization", "@id": "https://hackfest.ca/#organization", "name": "Hackfest", "url": "https://hackfest.ca/" }
     }
 
@@ -1209,68 +993,62 @@
       <dl class="event-facts-key">
         <div class="event-facts-item">
           <dt>Dates</dt>
-          <dd><time datetime="2026-10-29">29 au 31 oct. 2026</time></dd>
-          <dd class="event-facts-sub">18e édition</dd>
+          <dd><time datetime="2027-10-21">21 au 23 oct. 2027</time></dd>
+          <dd class="event-facts-sub">19e édition</dd>
         </div>
         <div class="event-facts-item">
           <dt>Lieu</dt>
-          <dd>Centre des congrès de Québec</dd>
-          <dd class="event-facts-sub">1000, boul. René-Lévesque Est</dd>
+          <dd>Québec, QC</dd>
+          
         </div>
         <div class="event-facts-item">
           <dt>Formations</dt>
-          <dd>26 au 29 oct.</dd>
+          <dd>18 au 21 oct.</dd>
           <dd class="event-facts-sub">Hôtel Palace Royal</dd>
         </div>
         <div class="event-facts-item">
           <dt>POLAR</dt>
-          <dd>29 oct.</dd>
+          <dd>21 oct.</dd>
           <dd class="event-facts-sub">Le Capitole de Québec</dd>
         </div>
       </dl>
-      <a class="btn btn-primary event-facts-cta" href="https://www.eventbrite.com/e/hackfest-2026-level-up-edition-registration-1816217959809?aff=oddtdtcreator" target="_blank" rel="noopener">Billets</a>
+      <a class="btn btn-primary event-facts-cta" href="https://www.eventbrite.ca/e/hackfest-2027-19x19-edition-registration-2004172443730?aff=oddtdtcreator" target="_blank" rel="noopener">Billets</a>
     </div>
 
     <details class="event-facts-more">
       <summary>
-        <h2 class="event-facts-title" id="event-facts-title">Hackfest 2026 en bref</h2>
+        <h2 class="event-facts-title" id="event-facts-title">Hackfest 2027 en bref</h2>
         <span class="event-facts-toggle">Tous les détails</span>
       </summary>
       <div class="event-facts-panel">
-        <p class="event-facts-summary">Hackfest 2026, 18e édition, se tient du 29 au 31 octobre 2026 au Centre des congrès de Québec (1000, boulevard René-Lévesque Est). Formations du 26 au 29 octobre et POLAR le 29 octobre. Billets sur Eventbrite.</p>
+        <p class="event-facts-summary">Hackfest 2027, 19e édition, se tient à Québec du 21 octobre (18 h) au 23 octobre 2027. Formations du 18 au 21 octobre à l&#39;Hôtel Palace Royal et POLAR le 21 octobre au Capitole de Québec. Billets sur Eventbrite, 50 % de rabais jusqu&#39;au 8 novembre.</p>
         <dl class="event-facts-list">
           <div class="event-facts-item">
             <dt>Dates</dt>
-            <dd>du 29 au 31 octobre 2026</dd>
+            <dd>du 21 octobre (18 h) au 23 octobre 2027</dd>
           </div>
           <div class="event-facts-item event-facts-item--wide">
             <dt>Lieu</dt>
-            <dd>Centre des congrès de Québec, 1000, boulevard René-Lévesque Est, Québec (Québec) G1R 5T8</dd>
+            <dd>Québec, QC</dd>
           </div>
           
           <div class="event-facts-item event-facts-item--wide">
             <dt>Billets</dt>
             <dd>
-              Hackfest 150&nbsp;$, CTF 15&nbsp;$, POLAR 330&nbsp;$, Hackfest + POLAR 420&nbsp;$ (taxes en sus).
-              <a href="https://www.eventbrite.com/e/hackfest-2026-level-up-edition-registration-1816217959809?aff=oddtdtcreator" target="_blank" rel="noopener">Acheter sur Eventbrite</a>
+              50 % de rabais jusqu&#39;au 8 novembre.
+              <a href="https://www.eventbrite.ca/e/hackfest-2027-19x19-edition-registration-2004172443730?aff=oddtdtcreator" target="_blank" rel="noopener">Acheter sur Eventbrite</a>
             </dd>
           </div>
           <div class="event-facts-item">
             <dt>Formations</dt>
-            <dd>du 26 au 29 octobre 2026, Hôtel Palace Royal</dd>
+            <dd>du 18 au 21 octobre 2027, Hôtel Palace Royal</dd>
           </div>
           <div class="event-facts-item">
             <dt>POLAR</dt>
-            <dd>29 octobre 2026, de 8 h à 18 h, Le Capitole de Québec</dd>
+            <dd>21 octobre 2027, Le Capitole de Québec</dd>
           </div>
-          <div class="event-facts-item">
-            <dt>CTF Hackfest</dt>
-            <dd>du 29 octobre 18 h au 30 octobre 18 h</dd>
-          </div>
-          <div class="event-facts-item">
-            <dt>StealthCup</dt>
-            <dd>31 octobre 2026, de 9 h à 17 h</dd>
-          </div>
+          
+          
           <div class="event-facts-item">
             <dt>Langues</dt>
             <dd>français et anglais</dd>
@@ -1281,10 +1059,7 @@
             <dd>Hackfest Communication inc.</dd>
           </div>
           
-          <div class="event-facts-item">
-            <dt>Appel de conférences</dt>
-            <dd><a href="https://cfp.hackfest.ca/hf2026/schedule/" target="_blank" rel="noopener">fermé le 25 août 2026, voir le programme</a></dd>
-          </div>
+          
         </dl>
         
         <p class="event-facts-updated">Mis à jour le <time datetime="2026-10-22">2026-10-22</time></p>
@@ -1460,77 +1235,25 @@
      role="dialog"
      aria-modal="true"
      aria-labelledby="announce-modal-title"
-     data-announce-id="news-2026-10-27"
-     data-announce-until="2026-10-31"
+     data-announce-id="thanks-2026-11-02"
+     data-announce-until="2026-11-30"
      data-announce-delay="1400">
 
   <button type="button" class="announce-close" aria-label="Fermer">&#10005;</button>
 
+  
+  
+  <img class="announce-image" src="https://hackfest.ca/assets/images/hackfest/merci-2026.webp" alt="La fourmi du Hackfest plante le drapeau HF au sommet du Château Frontenac, sous la pleine lune" width="1040" height="1040" loading="lazy">
+  
+
   <div class="announce-body">
-    <span class="announce-eyebrow">Nouveautés</span>
-    <h2 class="announce-title" id="announce-modal-title">Du nouveau au Hackfest 2026</h2>
+    <span class="announce-eyebrow">Merci !</span>
+    <h2 class="announce-title" id="announce-modal-title">Merci pour Hackfest 2026</h2>
     
+    
+    <p class="announce-text">Merci à tous les participants, aux partenaires et aux bénévoles qui ont fait de la 18e édition un succès. On a hâte de vous revoir !</p><p class="announce-text">Pour 2027, le Hackfest 19 prend pour thème le jeu de Go. Un goban compte 19 lignes sur 19, comme cette 19e édition. Dans le logo, cinq pierres HF forment le planeur du Jeu de la vie de Conway, un emblème des hackers. La dernière pierre est posée par une main robotisée : c&#39;est l&#39;IA, qui joue désormais à nos côtés. Rendez-vous du 21 au 23 octobre 2027.</p>
 
     
-    
-    <ul class="announce-items">
-      
-      
-      <li>
-        <a href="https://www.eventbrite.ca/e/proofpoint-insider-threat-management-itm-adaptive-email-dlp-tickets-2003924552280" class="announce-item announce-item--green" target="_blank" rel="noopener">
-          <span>
-            <span class="announce-item-title">Proofpoint - Workshop/CTF – Insider Threat Management (ITM) &amp; Adaptive Email DLP: Detecting Malicious Users and Preventing Data Exfiltration</span>
-            <span class="announce-item-text">Inscription obligatoire avant l&#39;atelier, faites-la maintenant. Apportez votre portable ! Salle 207, vendredi 30 octobre, 12h00 à 15h00.</span>
-          </span>
-          <span class="announce-item-arrow" aria-hidden="true">&rarr;</span>
-        </a>
-      </li>
-      
-      
-      <li>
-        <a href="halloween/index.html" class="announce-item announce-item--orange">
-          <span>
-            <span class="announce-item-title">Halloween : shooting photo gratuit</span>
-            <span class="announce-item-text">Samedi 31 octobre, de 13h à 15h : viens te faire photographier en costume avant le jugement du concours (500 $ au meilleur costume).</span>
-          </span>
-          <span class="announce-item-arrow" aria-hidden="true">&rarr;</span>
-        </a>
-      </li>
-      
-      
-      <li>
-        <a href="https://hackfest.ca/villages/echecs/" class="announce-item announce-item--orange">
-          <span>
-            <span class="announce-item-title">Nouveau : Chess Village</span>
-            <span class="announce-item-text">Présenté par Corsek avec Innofenyx. 3 échiquiers dans l&#39;Espace urbain, au 3e étage, les 30 et 31 octobre.</span>
-          </span>
-          <span class="announce-item-arrow" aria-hidden="true">&rarr;</span>
-        </a>
-      </li>
-      
-      
-      <li>
-        <a href="https://hackfest.ca/ctfs/beginner/" class="announce-item announce-item--red">
-          <span>
-            <span class="announce-item-title">Nouveau : Beginner CTF by Root-Me PRO</span>
-            <span class="announce-item-text">Domaines Windows, élévation de privilèges Linux, applications web, AWS et plus. Inclus avec le billet du Hackfest.</span>
-          </span>
-          <span class="announce-item-arrow" aria-hidden="true">&rarr;</span>
-        </a>
-      </li>
-      
-      
-      <li>
-        <a href="https://hackfest.ca/ctfs/stealthcup/" class="announce-item announce-item--green">
-          <span>
-            <span class="announce-item-title">StealthCup : inscriptions ouvertes</span>
-            <span class="announce-item-text">Des red teams notées sur leur discrétion, samedi 31 octobre. 12 équipes au maximum.</span>
-          </span>
-          <span class="announce-item-arrow" aria-hidden="true">&rarr;</span>
-        </a>
-      </li>
-      
-    </ul>
     
 
     
@@ -1538,6 +1261,8 @@
     
 
     <div class="announce-actions">
+      
+      <a href="hf19/index.html" class="announce-cta">Découvrir Hackfest 19</a>
       
       <button type="button" class="announce-dismiss">Plus tard</button>
     </div>

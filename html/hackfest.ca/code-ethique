@@ -26,7 +26,7 @@
 
 
 <!-- Primary meta -->
-<title>Code d'éthique — Hackfest 2026</title>
+<title>Code d'éthique — Hackfest 2027 - 19x19 Go Edition</title>
 <meta name="description" content="Code d'éthique de Hackfest Communication et de ses personnes liées.">
 
 
@@ -34,21 +34,21 @@
 
 <!-- Open Graph -->
 <meta property="og:type"        content="website">
-<meta property="og:site_name"   content="Hackfest 2026">
-<meta property="og:title"       content="Code d'éthique — Hackfest 2026">
+<meta property="og:site_name"   content="Hackfest 2027 - 19x19 Go Edition">
+<meta property="og:title"       content="Code d'éthique — Hackfest 2027 - 19x19 Go Edition">
 <meta property="og:description" content="Code d'éthique de Hackfest Communication et de ses personnes liées.">
 <meta property="og:url"         content="https://hackfest.ca/code-ethique/">
 <meta property="og:image"       content="https://hackfest.ca/assets/images/og/default.jpg">
 <meta property="og:image:width"  content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt"   content="Hackfest 2026">
+<meta property="og:image:alt"   content="Hackfest 2027 - 19x19 Go Edition">
 <meta property="og:locale"      content="fr_CA">
 
 
 <!-- Twitter Card -->
 <meta name="twitter:card"        content="summary_large_image">
 <meta name="twitter:site"        content="@hackfest_ca">
-<meta name="twitter:title"       content="Code d'éthique — Hackfest 2026">
+<meta name="twitter:title"       content="Code d'éthique — Hackfest 2027 - 19x19 Go Edition">
 <meta name="twitter:description" content="Code d'éthique de Hackfest Communication et de ses personnes liées.">
 <meta name="twitter:image"       content="https://hackfest.ca/assets/images/og/default.jpg">
 
@@ -658,77 +658,25 @@
      role="dialog"
      aria-modal="true"
      aria-labelledby="announce-modal-title"
-     data-announce-id="news-2026-10-27"
-     data-announce-until="2026-10-31"
+     data-announce-id="thanks-2026-11-02"
+     data-announce-until="2026-11-30"
      data-announce-delay="1400">
 
   <button type="button" class="announce-close" aria-label="Fermer">&#10005;</button>
 
+  
+  
+  <img class="announce-image" src="https://hackfest.ca/assets/images/hackfest/merci-2026.webp" alt="La fourmi du Hackfest plante le drapeau HF au sommet du Château Frontenac, sous la pleine lune" width="1040" height="1040" loading="lazy">
+  
+
   <div class="announce-body">
-    <span class="announce-eyebrow">Nouveautés</span>
-    <h2 class="announce-title" id="announce-modal-title">Du nouveau au Hackfest 2026</h2>
+    <span class="announce-eyebrow">Merci !</span>
+    <h2 class="announce-title" id="announce-modal-title">Merci pour Hackfest 2026</h2>
     
+    
+    <p class="announce-text">Merci à tous les participants, aux partenaires et aux bénévoles qui ont fait de la 18e édition un succès. On a hâte de vous revoir !</p><p class="announce-text">Pour 2027, le Hackfest 19 prend pour thème le jeu de Go. Un goban compte 19 lignes sur 19, comme cette 19e édition. Dans le logo, cinq pierres HF forment le planeur du Jeu de la vie de Conway, un emblème des hackers. La dernière pierre est posée par une main robotisée : c&#39;est l&#39;IA, qui joue désormais à nos côtés. Rendez-vous du 21 au 23 octobre 2027.</p>
 
     
-    
-    <ul class="announce-items">
-      
-      
-      <li>
-        <a href="https://www.eventbrite.ca/e/proofpoint-insider-threat-management-itm-adaptive-email-dlp-tickets-2003924552280" class="announce-item announce-item--green" target="_blank" rel="noopener">
-          <span>
-            <span class="announce-item-title">Proofpoint - Workshop/CTF – Insider Threat Management (ITM) &amp; Adaptive Email DLP: Detecting Malicious Users and Preventing Data Exfiltration</span>
-            <span class="announce-item-text">Inscription obligatoire avant l&#39;atelier, faites-la maintenant. Apportez votre portable ! Salle 207, vendredi 30 octobre, 12h00 à 15h00.</span>
-          </span>
-          <span class="announce-item-arrow" aria-hidden="true">&rarr;</span>
-        </a>
-      </li>
-      
-      
-      <li>
-        <a href="halloween/index.html" class="announce-item announce-item--orange">
-          <span>
-            <span class="announce-item-title">Halloween : shooting photo gratuit</span>
-            <span class="announce-item-text">Samedi 31 octobre, de 13h à 15h : viens te faire photographier en costume avant le jugement du concours (500 $ au meilleur costume).</span>
-          </span>
-          <span class="announce-item-arrow" aria-hidden="true">&rarr;</span>
-        </a>
-      </li>
-      
-      
-      <li>
-        <a href="https://hackfest.ca/villages/echecs/" class="announce-item announce-item--orange">
-          <span>
-            <span class="announce-item-title">Nouveau : Chess Village</span>
-            <span class="announce-item-text">Présenté par Corsek avec Innofenyx. 3 échiquiers dans l&#39;Espace urbain, au 3e étage, les 30 et 31 octobre.</span>
-          </span>
-          <span class="announce-item-arrow" aria-hidden="true">&rarr;</span>
-        </a>
-      </li>
-      
-      
-      <li>
-        <a href="https://hackfest.ca/ctfs/beginner/" class="announce-item announce-item--red">
-          <span>
-            <span class="announce-item-title">Nouveau : Beginner CTF by Root-Me PRO</span>
-            <span class="announce-item-text">Domaines Windows, élévation de privilèges Linux, applications web, AWS et plus. Inclus avec le billet du Hackfest.</span>
-          </span>
-          <span class="announce-item-arrow" aria-hidden="true">&rarr;</span>
-        </a>
-      </li>
-      
-      
-      <li>
-        <a href="https://hackfest.ca/ctfs/stealthcup/" class="announce-item announce-item--green">
-          <span>
-            <span class="announce-item-title">StealthCup : inscriptions ouvertes</span>
-            <span class="announce-item-text">Des red teams notées sur leur discrétion, samedi 31 octobre. 12 équipes au maximum.</span>
-          </span>
-          <span class="announce-item-arrow" aria-hidden="true">&rarr;</span>
-        </a>
-      </li>
-      
-    </ul>
     
 
     
@@ -736,6 +684,8 @@
     
 
     <div class="announce-actions">
+      
+      <a href="hf19/index.html" class="announce-cta">Découvrir Hackfest 19</a>
       
       <button type="button" class="announce-dismiss">Plus tard</button>
     </div>
