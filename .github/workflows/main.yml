@@ -31,8 +31,7 @@ jobs:
     name: save-change
     needs: download
     runs-on: ubuntu-latest
-    permissions:
-      contents: write
+
     steps:
       - uses: actions/checkout@v7
 
